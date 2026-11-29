@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1795945255, 2026-11-29
+## 0.514.0-edge.1795946238, 2026-11-29
 
-[`96b3f05`](https://github.com/dmellok/tesserae/commit/96b3f05ce580b8db51ba69d07be027a1ed69b9c7) Merge pull request #618 from bablokb/transit-guide
+[`d68549e`](https://github.com/dmellok/tesserae/commit/d68549eee117b3c1adbac96e97bc28ef916fe055) Merge pull request #619 from skynet01/ui/dashboard-sidebar
 
 ---
 
