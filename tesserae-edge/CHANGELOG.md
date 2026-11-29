@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1795946238, 2026-11-29
+## 0.514.0-edge.1795955095, 2026-11-29
 
-[`d68549e`](https://github.com/dmellok/tesserae/commit/d68549eee117b3c1adbac96e97bc28ef916fe055) Merge pull request #619 from skynet01/ui/dashboard-sidebar
+[`6fc8f89`](https://github.com/dmellok/tesserae/commit/6fc8f8933de75455656f4c47173270dc591ea64c) Merge pull request #620 from dmellok/fix/lineups-toggle-test-race
 
 ---
 
