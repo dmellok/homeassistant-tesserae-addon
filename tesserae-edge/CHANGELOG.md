@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1795640581, 2026-11-25
+## 0.514.0-edge.1795945255, 2026-11-29
 
-[`2bc2d3d`](https://github.com/dmellok/tesserae/commit/2bc2d3d747f89b73b49861ea54ee6e7d19d0dbd3) Merge pull request #615 from dmellok/fix/webpage-render-height
+[`96b3f05`](https://github.com/dmellok/tesserae/commit/96b3f05ce580b8db51ba69d07be027a1ed69b9c7) Merge pull request #618 from bablokb/transit-guide
 
 ---
 
