@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1795955095, 2026-11-29
+## 0.514.0-edge.1795979831, 2026-11-29
 
-[`6fc8f89`](https://github.com/dmellok/tesserae/commit/6fc8f8933de75455656f4c47173270dc591ea64c) Merge pull request #620 from dmellok/fix/lineups-toggle-test-race
+[`469143f`](https://github.com/dmellok/tesserae/commit/469143f4d358f3ade08d71c0378aafed9f5dbe0c) Merge pull request #621 from dmellok/feat/live-mode
 
 ---
 
