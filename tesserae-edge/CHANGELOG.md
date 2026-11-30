@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1795979831, 2026-11-29
+## 0.514.0-edge.1796030253, 2026-11-30
 
-[`469143f`](https://github.com/dmellok/tesserae/commit/469143f4d358f3ade08d71c0378aafed9f5dbe0c) Merge pull request #621 from dmellok/feat/live-mode
+[`62ab003`](https://github.com/dmellok/tesserae/commit/62ab0037c3f452ed292de4cb953ccedf20856b5b) Merge pull request #624 from dmellok/fix/trmnl-signed-render-url
 
 ---
 
