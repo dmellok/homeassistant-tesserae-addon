@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1796086991, 2026-12-01
+## 0.514.0-edge.1796092012, 2026-12-01
 
-[`8fda125`](https://github.com/dmellok/tesserae/commit/8fda125928452ee31827d0235a2490703c22be13) Merge pull request #627 from dmellok/fix/update-link-system-page
+[`6a664cb`](https://github.com/dmellok/tesserae/commit/6a664cbfd469e15627ffaaec967cabc59da9f0e2) Merge pull request #628 from dmellok/fix/next-update-checkin-wording
 
 ---
 
