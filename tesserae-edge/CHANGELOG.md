@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.514.0-edge.1796030253, 2026-11-30
+## 0.514.0-edge.1796086991, 2026-12-01
 
-[`62ab003`](https://github.com/dmellok/tesserae/commit/62ab0037c3f452ed292de4cb953ccedf20856b5b) Merge pull request #624 from dmellok/fix/trmnl-signed-render-url
+[`8fda125`](https://github.com/dmellok/tesserae/commit/8fda125928452ee31827d0235a2490703c22be13) Merge pull request #627 from dmellok/fix/update-link-system-page
 
 ---
 
