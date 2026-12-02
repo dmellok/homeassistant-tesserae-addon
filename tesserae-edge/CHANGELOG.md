@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796242768, 2026-12-02
+## 0.515.0-edge.1796245251, 2026-12-02
 
-[`0530b24`](https://github.com/dmellok/tesserae/commit/0530b24a48efde12940e695ba33a6d732f37c634) Merge pull request #646 from dmellok/fix/native-wake-cadence
+[`8e0574c`](https://github.com/dmellok/tesserae/commit/8e0574c9bc76ed81546b3e6f93e547e3d718524d) Merge pull request #647 from dmellok/feat/native-16-greys
 
 ---
 
