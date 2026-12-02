@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796197353, 2026-12-02
+## 0.515.0-edge.1796198060, 2026-12-02
 
-[`5561292`](https://github.com/dmellok/tesserae/commit/5561292a4de08d8f01836fbbd473987bb7877336) Merge pull request #636 from dmellok/fix/native-follow-mcp
+[`0d9c47b`](https://github.com/dmellok/tesserae/commit/0d9c47bddbbcf548e1a755f6effc0a24e1527e0d) Merge pull request #637 from dmellok/perf/native-live-states
 
 ---
 
