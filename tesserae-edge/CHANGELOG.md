@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796198060, 2026-12-02
+## 0.515.0-edge.1796198677, 2026-12-02
 
-[`0d9c47b`](https://github.com/dmellok/tesserae/commit/0d9c47bddbbcf548e1a755f6effc0a24e1527e0d) Merge pull request #637 from dmellok/perf/native-live-states
+[`78dfc52`](https://github.com/dmellok/tesserae/commit/78dfc52a43712508a42de960b427d37bda43fe61) Merge pull request #635 from dmellok/feat/native-telemetry
 
 ---
 
