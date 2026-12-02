@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796093654, 2026-12-01
+## 0.515.0-edge.1796189480, 2026-12-02
 
-[`f0b95fb`](https://github.com/dmellok/tesserae/commit/f0b95fbffba6d2a40636ecce8ff79c65ed015ca7) chore: bump to 0.515.0 (TRMNL access token outside the local network, TRMNL frames behind a proxy, next-update wording, update notice link)
+[`9fe0855`](https://github.com/dmellok/tesserae/commit/9fe0855249c3691fdf9500680f55e9bee586254a) Merge pull request #633 from dmellok/feat/native-devices
 
 ---
 
