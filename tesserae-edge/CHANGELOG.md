@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796212062, 2026-12-02
+## 0.515.0-edge.1796218190, 2026-12-02
 
-[`33db005`](https://github.com/dmellok/tesserae/commit/33db005f7bef0725032a3412e2b48cb4a71fcc06) Merge pull request #641 from dmellok/feat/native-editor-3
+[`2ccfa7c`](https://github.com/dmellok/tesserae/commit/2ccfa7c9ddebd55d05e455cb195dad71e2f2584f) Merge pull request #644 from dmellok/feat/native-show-me
 
 ---
 
