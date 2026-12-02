@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796198677, 2026-12-02
+## 0.515.0-edge.1796212062, 2026-12-02
 
-[`78dfc52`](https://github.com/dmellok/tesserae/commit/78dfc52a43712508a42de960b427d37bda43fe61) Merge pull request #635 from dmellok/feat/native-telemetry
+[`33db005`](https://github.com/dmellok/tesserae/commit/33db005f7bef0725032a3412e2b48cb4a71fcc06) Merge pull request #641 from dmellok/feat/native-editor-3
 
 ---
 
