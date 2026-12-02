@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796189480, 2026-12-02
+## 0.515.0-edge.1796194785, 2026-12-02
 
-[`9fe0855`](https://github.com/dmellok/tesserae/commit/9fe0855249c3691fdf9500680f55e9bee586254a) Merge pull request #633 from dmellok/feat/native-devices
+[`c7b878b`](https://github.com/dmellok/tesserae/commit/c7b878b3d914f50e1ca33f73f35f65592dc00b03) Merge pull request #634 from dmellok/feat/native-editor-2
 
 ---
 
