@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796194785, 2026-12-02
+## 0.515.0-edge.1796197353, 2026-12-02
 
-[`c7b878b`](https://github.com/dmellok/tesserae/commit/c7b878b3d914f50e1ca33f73f35f65592dc00b03) Merge pull request #634 from dmellok/feat/native-editor-2
+[`5561292`](https://github.com/dmellok/tesserae/commit/5561292a4de08d8f01836fbbd473987bb7877336) Merge pull request #636 from dmellok/fix/native-follow-mcp
 
 ---
 
