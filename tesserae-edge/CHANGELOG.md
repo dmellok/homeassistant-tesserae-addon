@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796347708, 2026-12-04
+## 0.515.0-edge.1796349069, 2026-12-04
 
-[`0475260`](https://github.com/dmellok/tesserae/commit/04752604c32289c078e1379b41835ae3ef0f7ee3) Merge pull request #650 from dmellok/fix/status-bar-title-style
+[`e389de7`](https://github.com/dmellok/tesserae/commit/e389de7f17340dcd2b791582f7ffe699ddc155af) Merge pull request #654 from dmellok/feat/native-kit
 
 ---
 
