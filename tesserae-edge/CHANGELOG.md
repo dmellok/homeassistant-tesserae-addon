@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796346740, 2026-12-04
+## 0.515.0-edge.1796347708, 2026-12-04
 
-[`726a9da`](https://github.com/dmellok/tesserae/commit/726a9dadafc110b19f44b35ed8207b18d1fcdd3f) Merge pull request #652 from dmellok/fix/by-hand-on-request
+[`0475260`](https://github.com/dmellok/tesserae/commit/04752604c32289c078e1379b41835ae3ef0f7ee3) Merge pull request #650 from dmellok/fix/status-bar-title-style
 
 ---
 
