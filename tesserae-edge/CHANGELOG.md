@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796349069, 2026-12-04
+## 0.515.0-edge.1796351520, 2026-12-04
 
-[`e389de7`](https://github.com/dmellok/tesserae/commit/e389de7f17340dcd2b791582f7ffe699ddc155af) Merge pull request #654 from dmellok/feat/native-kit
+[`2563d9f`](https://github.com/dmellok/tesserae/commit/2563d9f0f32e23d708fe35da0c2d5d24f36841a0) Merge pull request #655 from dmellok/fix/ha-entities-reorder
 
 ---
 
