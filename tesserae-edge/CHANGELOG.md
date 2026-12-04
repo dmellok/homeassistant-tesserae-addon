@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796351520, 2026-12-04
+## 0.515.0-edge.1796356284, 2026-12-04
 
-[`2563d9f`](https://github.com/dmellok/tesserae/commit/2563d9f0f32e23d708fe35da0c2d5d24f36841a0) Merge pull request #655 from dmellok/fix/ha-entities-reorder
+[`95c36cf`](https://github.com/dmellok/tesserae/commit/95c36cf44a45c129bb0ca0f7cabc9722cbb6bb40) Merge pull request #656 from dmellok/fix/timer-deck-min-hold
 
 ---
 
