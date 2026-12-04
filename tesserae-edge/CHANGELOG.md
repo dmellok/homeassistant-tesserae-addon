@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796359359, 2026-12-04
+## 0.515.0-edge.1796360402, 2026-12-04
 
-[`9cc33f7`](https://github.com/dmellok/tesserae/commit/9cc33f70ad268dbb8ed4a4fc52dad8f112baf8c6) Merge pull request #657 from dmellok/docs/visionect-ha-app
+[`e077aee`](https://github.com/dmellok/tesserae/commit/e077aeeca0bb0ec1a8ef062afee3116eb48860a1) Merge pull request #658 from dmellok/fix/timer-deck-paced-leftovers
 
 ---
 
