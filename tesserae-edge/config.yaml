@@ -18,8 +18,13 @@ ports:
   # (which uses 8765). Both can run side by side, and edge is still
   # reachable from LAN clients / generic-camera entities directly.
   "8765/tcp": 8766
+  # Visionect signs dial TCP 11113. Off by default here so edge can run
+  # beside the stable add-on, which holds host port 11113; give it a host
+  # port under Network to point signs at edge.
+  "11113/tcp": null
 ports_description:
   "8765/tcp": Tesserae Edge API + TRMNL BYOS HTTP endpoint (host port 8766)
+  "11113/tcp": Visionect signs (Joan). Off by default; set a host port to use it.
 homeassistant_api: false
 # hassio_api: true lets Tesserae call back to HA Supervisor's local
 # add-on API. We use exactly one endpoint — ``network/info`` — to
