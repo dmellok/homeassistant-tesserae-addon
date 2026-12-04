@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796245251, 2026-12-02
+## 0.515.0-edge.1796346740, 2026-12-04
 
-[`8e0574c`](https://github.com/dmellok/tesserae/commit/8e0574c9bc76ed81546b3e6f93e547e3d718524d) Merge pull request #647 from dmellok/feat/native-16-greys
+[`726a9da`](https://github.com/dmellok/tesserae/commit/726a9dadafc110b19f44b35ed8207b18d1fcdd3f) Merge pull request #652 from dmellok/fix/by-hand-on-request
 
 ---
 
