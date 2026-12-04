@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796361939, 2026-12-04
+## 0.515.0-edge.1796362670, 2026-12-04
 
-[`d1c2d1c`](https://github.com/dmellok/tesserae/commit/d1c2d1c60ed266013d31c09367183f383abc5d85) Merge pull request #659 from dmellok/feat/starter-dashboards
+[`4095c67`](https://github.com/dmellok/tesserae/commit/4095c67a7fb7992f4134ae133ef44590b90b10db) Merge pull request #662 from dmellok/feat/status-bar-vertical-overlay
 
 ---
 
