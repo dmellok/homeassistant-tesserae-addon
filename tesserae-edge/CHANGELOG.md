@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796360402, 2026-12-04
+## 0.515.0-edge.1796361939, 2026-12-04
 
-[`e077aee`](https://github.com/dmellok/tesserae/commit/e077aeeca0bb0ec1a8ef062afee3116eb48860a1) Merge pull request #658 from dmellok/fix/timer-deck-paced-leftovers
+[`d1c2d1c`](https://github.com/dmellok/tesserae/commit/d1c2d1c60ed266013d31c09367183f383abc5d85) Merge pull request #659 from dmellok/feat/starter-dashboards
 
 ---
 
