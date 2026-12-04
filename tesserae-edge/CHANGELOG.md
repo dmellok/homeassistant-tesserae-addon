@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796356284, 2026-12-04
+## 0.515.0-edge.1796359359, 2026-12-04
 
-[`95c36cf`](https://github.com/dmellok/tesserae/commit/95c36cf44a45c129bb0ca0f7cabc9722cbb6bb40) Merge pull request #656 from dmellok/fix/timer-deck-min-hold
+[`9cc33f7`](https://github.com/dmellok/tesserae/commit/9cc33f70ad268dbb8ed4a4fc52dad8f112baf8c6) Merge pull request #657 from dmellok/docs/visionect-ha-app
 
 ---
 
