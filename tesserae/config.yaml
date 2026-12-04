@@ -20,12 +20,14 @@ ports:
   # for the UI inside the HA iframe.
   "8765/tcp": 8765
   # Visionect signs (Joan 6 / Joan 13) dial the server on TCP 11113, the
-  # port stored in their flash. Without this mapping they never reach
-  # Tesserae's Visionect listener inside the container.
-  "11113/tcp": 11113
+  # port stored in their flash. Without a mapping they never reach
+  # Tesserae's Visionect listener inside the container. Off by default,
+  # so an update cannot fail to start on a host where 11113 is taken:
+  # set the host port to 11113 under Network to use signs.
+  "11113/tcp": null
 ports_description:
   "8765/tcp": Tesserae API + TRMNL BYOS HTTP endpoint
-  "11113/tcp": Visionect signs (Joan). Clear it if you have none.
+  "11113/tcp": Visionect signs (Joan). Off by default; set it to 11113 to use them.
 homeassistant_api: false
 # hassio_api: true lets Tesserae call back to HA Supervisor's local
 # add-on API. We use exactly one endpoint — ``network/info`` — to
