@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796362670, 2026-12-04
+## 0.515.0-edge.1796459057, 2026-12-05
 
-[`4095c67`](https://github.com/dmellok/tesserae/commit/4095c67a7fb7992f4134ae133ef44590b90b10db) Merge pull request #662 from dmellok/feat/status-bar-vertical-overlay
+[`a443e85`](https://github.com/dmellok/tesserae/commit/a443e853485554ff016552eefea123d6dc07c4b6) Merge pull request #666 from dmellok/feat/native-progress-and-list
 
 ---
 
