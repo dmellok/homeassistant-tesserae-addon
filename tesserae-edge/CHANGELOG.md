@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796464194, 2026-12-05
+## 0.516.0-edge.1796502855, 2026-12-05
 
-[`3f1f5ee`](https://github.com/dmellok/tesserae/commit/3f1f5eef6df8e5a7843e0f8c4591c6abd132444d) Merge pull request #668 from dmellok/fix/local-browser-tests
+[`421484f`](https://github.com/dmellok/tesserae/commit/421484f408d24e34c9b6aa30a4778aa095b33961) Merge pull request #669 from dmellok/chore/bump-0.516.0
 
 ---
 
