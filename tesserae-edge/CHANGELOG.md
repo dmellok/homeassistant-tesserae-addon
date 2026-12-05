@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.515.0-edge.1796460447, 2026-12-05
+## 0.515.0-edge.1796464194, 2026-12-05
 
-[`d18cd1f`](https://github.com/dmellok/tesserae/commit/d18cd1f8c8c17d9e04c02273df22f79ee719c617) Merge pull request #667 from dmellok/chore/renderer-shadow-cache
+[`3f1f5ee`](https://github.com/dmellok/tesserae/commit/3f1f5eef6df8e5a7843e0f8c4591c6abd132444d) Merge pull request #668 from dmellok/fix/local-browser-tests
 
 ---
 
