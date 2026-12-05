@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.516.0-edge.1796506615, 2026-12-05
+## 0.517.0-edge.1796512271, 2026-12-05
 
-[`6b07693`](https://github.com/dmellok/tesserae/commit/6b0769375ed509d1e3591296ea3fefd2d2b02783) Merge pull request #671 from dmellok/docs/readme-frame-tvs-confirmed
+[`f006c9f`](https://github.com/dmellok/tesserae/commit/f006c9ff7de4389393b87da2ed5fa84935d03c38) Merge pull request #672 from dmellok/feat/agent-page-whats-new
 
 ---
 
