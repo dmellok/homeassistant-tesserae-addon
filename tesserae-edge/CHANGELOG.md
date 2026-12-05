@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.516.0-edge.1796502855, 2026-12-05
+## 0.516.0-edge.1796506024, 2026-12-05
 
-[`421484f`](https://github.com/dmellok/tesserae/commit/421484f408d24e34c9b6aa30a4778aa095b33961) Merge pull request #669 from dmellok/chore/bump-0.516.0
+[`2b4db54`](https://github.com/dmellok/tesserae/commit/2b4db545864ce162e3c4c1f80eab43ec7a64c2f1) Merge pull request #670 from dmellok/docs/readme-eink-lcd
 
 ---
 
