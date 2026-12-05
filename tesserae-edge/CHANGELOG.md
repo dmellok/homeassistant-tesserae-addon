@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.516.0-edge.1796506024, 2026-12-05
+## 0.516.0-edge.1796506615, 2026-12-05
 
-[`2b4db54`](https://github.com/dmellok/tesserae/commit/2b4db545864ce162e3c4c1f80eab43ec7a64c2f1) Merge pull request #670 from dmellok/docs/readme-eink-lcd
+[`6b07693`](https://github.com/dmellok/tesserae/commit/6b0769375ed509d1e3591296ea3fefd2d2b02783) Merge pull request #671 from dmellok/docs/readme-frame-tvs-confirmed
 
 ---
 
