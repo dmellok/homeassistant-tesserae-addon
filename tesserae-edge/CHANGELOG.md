@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.517.1-edge.1796519466, 2026-12-06
+## 0.518.0-edge.1796541015, 2026-12-06
 
-[`e448429`](https://github.com/dmellok/tesserae/commit/e448429aa767c13466af9ed31ae19682d447f99a) Merge pull request #674 from dmellok/fix/whats-new-fixed-size
+[`f8021e4`](https://github.com/dmellok/tesserae/commit/f8021e4bfd8e351c701d9f0bc9e525a0487646fb) Merge pull request #676 from dmellok/feat/native-panels
 
 ---
 
