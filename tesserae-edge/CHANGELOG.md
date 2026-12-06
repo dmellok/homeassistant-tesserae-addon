@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.517.0-edge.1796512271, 2026-12-05
+## 0.517.0-edge.1796515019, 2026-12-06
 
-[`f006c9f`](https://github.com/dmellok/tesserae/commit/f006c9ff7de4389393b87da2ed5fa84935d03c38) Merge pull request #672 from dmellok/feat/agent-page-whats-new
+[`38fccfd`](https://github.com/dmellok/tesserae/commit/38fccfd9715b8d0e1c3cfa92e0fe82178c714a83) Merge pull request #673 from dmellok/feat/whats-new-community
 
 ---
 
