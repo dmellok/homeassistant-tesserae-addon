@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.517.0-edge.1796515019, 2026-12-06
+## 0.517.1-edge.1796519466, 2026-12-06
 
-[`38fccfd`](https://github.com/dmellok/tesserae/commit/38fccfd9715b8d0e1c3cfa92e0fe82178c714a83) Merge pull request #673 from dmellok/feat/whats-new-community
+[`e448429`](https://github.com/dmellok/tesserae/commit/e448429aa767c13466af9ed31ae19682d447f99a) Merge pull request #674 from dmellok/fix/whats-new-fixed-size
 
 ---
 
