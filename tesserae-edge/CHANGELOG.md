@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.518.0-edge.1796541015, 2026-12-06
+## 0.518.1-edge.1796543131, 2026-12-06
 
-[`f8021e4`](https://github.com/dmellok/tesserae/commit/f8021e4bfd8e351c701d9f0bc9e525a0487646fb) Merge pull request #676 from dmellok/feat/native-panels
+[`eb25951`](https://github.com/dmellok/tesserae/commit/eb2595194bf3ce545e71fab6e6ac30b5fbe08d41) Merge pull request #677 from dmellok/fix/alert-touch-through
 
 ---
 
