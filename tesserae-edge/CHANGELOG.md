@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.518.1-edge.1796543131, 2026-12-06
+## 0.519.0-edge.1796545079, 2026-12-06
 
-[`eb25951`](https://github.com/dmellok/tesserae/commit/eb2595194bf3ce545e71fab6e6ac30b5fbe08d41) Merge pull request #677 from dmellok/fix/alert-touch-through
+[`55290da`](https://github.com/dmellok/tesserae/commit/55290da5d9a9391ad62b785628f47e0a284b013d) Merge pull request #678 from dmellok/feat/send-pan-and-fit
 
 ---
 
