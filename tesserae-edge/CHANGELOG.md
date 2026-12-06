@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.519.1-edge.1796546285, 2026-12-06
+## 0.520.0-edge.1796562488, 2026-12-06
 
-[`2e8b8bf`](https://github.com/dmellok/tesserae/commit/2e8b8bf9d143a0311fba155eadcc818c718e42b5) Merge pull request #679 from dmellok/chore/mcp-0.23.0
+[`9aa2f45`](https://github.com/dmellok/tesserae/commit/9aa2f45ac4451f251285262065ef7dea933523fb) Merge pull request #680 from dmellok/feat/native-scroll-keys-motion
 
 ---
 
