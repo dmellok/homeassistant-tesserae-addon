@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.519.0-edge.1796545079, 2026-12-06
+## 0.519.1-edge.1796546285, 2026-12-06
 
-[`55290da`](https://github.com/dmellok/tesserae/commit/55290da5d9a9391ad62b785628f47e0a284b013d) Merge pull request #678 from dmellok/feat/send-pan-and-fit
+[`2e8b8bf`](https://github.com/dmellok/tesserae/commit/2e8b8bf9d143a0311fba155eadcc818c718e42b5) Merge pull request #679 from dmellok/chore/mcp-0.23.0
 
 ---
 
