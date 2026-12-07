@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.528.1-edge.1796642904, 2026-12-07
+## 0.528.1-edge.1796645643, 2026-12-07
 
-[`9fa8b52`](https://github.com/dmellok/tesserae/commit/9fa8b52f94ccbd1b8bcc4abca593e0bba185df3a) feat(native): a live camera's frame is handed to a screen once
+[`70f621c`](https://github.com/dmellok/tesserae/commit/70f621c102c4b1745795071801bd9fbc031ed3d6) Merge pull request #700 from dmellok/docs/photo-frame-readme
 
 ---
 
