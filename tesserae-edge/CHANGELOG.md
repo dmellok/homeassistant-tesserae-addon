@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.526.0-edge.1796630245, 2026-12-07
+## 0.527.0-edge.1796641213, 2026-12-07
 
-[`f34887e`](https://github.com/dmellok/tesserae/commit/f34887ebc6fbd420414d681bd68ca60b7ce73aa6) Merge pull request #698 from dmellok/feat/native-panel-screens
+[`d07b196`](https://github.com/dmellok/tesserae/commit/d07b196beabbf7df378e5110c8eb2be9ee29cfbb) feat(native): a camera on a lit control panel moves; pictures as JPEG
 
 ---
 
