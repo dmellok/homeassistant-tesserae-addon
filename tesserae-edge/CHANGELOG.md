@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.523.1-edge.1796615296, 2026-12-07
+## 0.524.0-edge.1796616415, 2026-12-07
 
-[`4af203e`](https://github.com/dmellok/tesserae/commit/4af203ea104da4af43d625b9925b25f71d71287c) Merge pull request #665 from jseiden12/smart-sync-early-checkin-664
+[`f90c030`](https://github.com/dmellok/tesserae/commit/f90c030e06ac238775057fb255e466f21f121738) Merge pull request #693 from dmellok/feat/waveshare-lcd-4-kind
 
 ---
 
