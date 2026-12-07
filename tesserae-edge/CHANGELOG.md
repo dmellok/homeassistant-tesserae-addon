@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.527.1-edge.1796641740, 2026-12-07
+## 0.527.2-edge.1796642251, 2026-12-07
 
-[`c30fd5e`](https://github.com/dmellok/tesserae/commit/c30fd5ef510ec12a01956261d74e9f6b043f5723) fix(native): the live camera reader reaches Home Assistant
+[`5a9a08e`](https://github.com/dmellok/tesserae/commit/5a9a08e3e85db6ceca4f098f0b8fa6c4d52cf519) fix(native): a video camera shown live is asked for stills, not a made-up stream
 
 ---
 
