@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.523.0-edge.1796614016, 2026-12-07
+## 0.523.1-edge.1796615296, 2026-12-07
 
-[`de7c247`](https://github.com/dmellok/tesserae/commit/de7c2478bc83a8af4822dec838fc507eaade7693) Merge pull request #692 from dmellok/release/0.523.0
+[`4af203e`](https://github.com/dmellok/tesserae/commit/4af203ea104da4af43d625b9925b25f71d71287c) Merge pull request #665 from jseiden12/smart-sync-early-checkin-664
 
 ---
 
