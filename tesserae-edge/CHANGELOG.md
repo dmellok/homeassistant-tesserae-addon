@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.523.0-edge.1796612319, 2026-12-07
+## 0.523.0-edge.1796614016, 2026-12-07
 
-[`f9e5879`](https://github.com/dmellok/tesserae/commit/f9e58799d49af5612038108ba476509be1defd6a) Merge pull request #688 from dmellok/security/pairing-brute-force
+[`de7c247`](https://github.com/dmellok/tesserae/commit/de7c2478bc83a8af4822dec838fc507eaade7693) Merge pull request #692 from dmellok/release/0.523.0
 
 ---
 
