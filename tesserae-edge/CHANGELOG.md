@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.525.2-edge.1796620367, 2026-12-07
+## 0.525.3-edge.1796622229, 2026-12-07
 
-[`36b3816`](https://github.com/dmellok/tesserae/commit/36b3816e4dde325df53ee5026e92707efbf3fd8a) Merge pull request #694 from dmellok/feat/waveshare-lcd-4-ota
+[`3524490`](https://github.com/dmellok/tesserae/commit/352449068a2327a33af18ebd8c1bed6077a61a92) Merge pull request #695 from dmellok/chore/0.525.3
 
 ---
 
