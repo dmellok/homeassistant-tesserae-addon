@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.529.0-edge.1796680956, 2026-12-07
+## 0.530.1-edge.1796681850, 2026-12-07
 
-[`aafa00a`](https://github.com/dmellok/tesserae/commit/aafa00a73d06558038be1b8de9e2bd35bfb410ba) feat(whats-new): the agent log, sharing a control panel, following a panel build
+[`7a2c7c0`](https://github.com/dmellok/tesserae/commit/7a2c7c03564c110c04fd591a540f533d094b6382) chore(native): the browser renderer built from tesserae-native 4a52305
 
 ---
 
