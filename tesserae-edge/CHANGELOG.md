@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.525.0-edge.1796617284, 2026-12-07
+## 0.525.1-edge.1796618791, 2026-12-07
 
-[`df0f657`](https://github.com/dmellok/tesserae/commit/df0f657f245db82b694dd6e530088ec49b08d61c) Merge pull request #690 from skynet01/pr/priority-never-shows
+[`c7b3b9c`](https://github.com/dmellok/tesserae/commit/c7b3b9c03dfbe66ebcf10a2184e14f19965a9540) Merge pull request #691 from skynet01/pr/memory-bounds
 
 ---
 
