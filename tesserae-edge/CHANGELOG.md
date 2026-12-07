@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.527.2-edge.1796642251, 2026-12-07
+## 0.528.1-edge.1796642904, 2026-12-07
 
-[`5a9a08e`](https://github.com/dmellok/tesserae/commit/5a9a08e3e85db6ceca4f098f0b8fa6c4d52cf519) fix(native): a video camera shown live is asked for stills, not a made-up stream
+[`9fa8b52`](https://github.com/dmellok/tesserae/commit/9fa8b52f94ccbd1b8bcc4abca593e0bba185df3a) feat(native): a live camera's frame is handed to a screen once
 
 ---
 
