@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.530.2-edge.1796682548, 2026-12-07
+## 0.530.3-edge.1796684286, 2026-12-07
 
-[`fe3edac`](https://github.com/dmellok/tesserae/commit/fe3edac54cebe0cf0fcfe8c2e446f848e8f958d2) test(agent): the log's days are counted at noon, in any time zone
+[`422261a`](https://github.com/dmellok/tesserae/commit/422261ae95832c2babf20fd870ba265a7d0e302b) chore(mcp): tesserae-mcp 0.24.0, and the server expects it
 
 ---
 
