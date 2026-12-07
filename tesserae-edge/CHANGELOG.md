@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.525.1-edge.1796618791, 2026-12-07
+## 0.525.2-edge.1796620367, 2026-12-07
 
-[`c7b3b9c`](https://github.com/dmellok/tesserae/commit/c7b3b9c03dfbe66ebcf10a2184e14f19965a9540) Merge pull request #691 from skynet01/pr/memory-bounds
+[`36b3816`](https://github.com/dmellok/tesserae/commit/36b3816e4dde325df53ee5026e92707efbf3fd8a) Merge pull request #694 from dmellok/feat/waveshare-lcd-4-ota
 
 ---
 
