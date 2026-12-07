@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.531.0-edge.1796685784, 2026-12-07
+## 0.531.1-edge.1796687236, 2026-12-07
 
-[`e8be504`](https://github.com/dmellok/tesserae/commit/e8be504c3023fe703b339a1be73fdbc334e89f6a) Merge pull request #702 from dmellok/feat/demo-touches
+[`00b31e3`](https://github.com/dmellok/tesserae/commit/00b31e368d012e5969febc98c1f7caef6c0dc19f) Merge pull request #703 from dmellok/chore/browser-renderer
 
 ---
 
