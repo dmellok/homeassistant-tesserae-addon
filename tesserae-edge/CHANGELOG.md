@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.530.1-edge.1796681850, 2026-12-07
+## 0.530.2-edge.1796682548, 2026-12-07
 
-[`7a2c7c0`](https://github.com/dmellok/tesserae/commit/7a2c7c03564c110c04fd591a540f533d094b6382) chore(native): the browser renderer built from tesserae-native 4a52305
+[`fe3edac`](https://github.com/dmellok/tesserae/commit/fe3edac54cebe0cf0fcfe8c2e446f848e8f958d2) test(agent): the log's days are counted at noon, in any time zone
 
 ---
 
