@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.524.0-edge.1796616415, 2026-12-07
+## 0.525.0-edge.1796617284, 2026-12-07
 
-[`f90c030`](https://github.com/dmellok/tesserae/commit/f90c030e06ac238775057fb255e466f21f121738) Merge pull request #693 from dmellok/feat/waveshare-lcd-4-kind
+[`df0f657`](https://github.com/dmellok/tesserae/commit/df0f657f245db82b694dd6e530088ec49b08d61c) Merge pull request #690 from skynet01/pr/priority-never-shows
 
 ---
 
