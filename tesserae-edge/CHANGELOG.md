@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.525.3-edge.1796622229, 2026-12-07
+## 0.526.0-edge.1796630245, 2026-12-07
 
-[`3524490`](https://github.com/dmellok/tesserae/commit/352449068a2327a33af18ebd8c1bed6077a61a92) Merge pull request #695 from dmellok/chore/0.525.3
+[`f34887e`](https://github.com/dmellok/tesserae/commit/f34887ebc6fbd420414d681bd68ca60b7ce73aa6) Merge pull request #698 from dmellok/feat/native-panel-screens
 
 ---
 
