@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.521.0-edge.1796569793, 2026-12-06
+## 0.522.0-edge.1796608149, 2026-12-07
 
-[`0d8dcf5`](https://github.com/dmellok/tesserae/commit/0d8dcf587184002701c86958e302c8bcdf206884) Merge pull request #681 from dmellok/feat/native-guards-lock-pages
+[`aee537e`](https://github.com/dmellok/tesserae/commit/aee537ef76d351564dcabb63dd2433640f16ccab) Merge pull request #687 from dmellok/feat/native-slide
 
 ---
 
