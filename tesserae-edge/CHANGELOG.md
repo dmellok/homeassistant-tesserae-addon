@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.527.0-edge.1796641213, 2026-12-07
+## 0.527.1-edge.1796641740, 2026-12-07
 
-[`d07b196`](https://github.com/dmellok/tesserae/commit/d07b196beabbf7df378e5110c8eb2be9ee29cfbb) feat(native): a camera on a lit control panel moves; pictures as JPEG
+[`c30fd5e`](https://github.com/dmellok/tesserae/commit/c30fd5ef510ec12a01956261d74e9f6b043f5723) fix(native): the live camera reader reaches Home Assistant
 
 ---
 
