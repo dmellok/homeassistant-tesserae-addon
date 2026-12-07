@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.528.2-edge.1796679908, 2026-12-07
+## 0.529.0-edge.1796680956, 2026-12-07
 
-[`820386c`](https://github.com/dmellok/tesserae/commit/820386c5e4c01ff64905f7a1b5412b25bb1e80b9) fix(agent): an agent building a control panel can be followed
+[`aafa00a`](https://github.com/dmellok/tesserae/commit/aafa00a73d06558038be1b8de9e2bd35bfb410ba) feat(whats-new): the agent log, sharing a control panel, following a panel build
 
 ---
 
