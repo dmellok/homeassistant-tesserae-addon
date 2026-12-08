@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.538.0-edge.1796717437, 2026-12-08
+## 0.539.0-edge.1796720313, 2026-12-08
 
-[`2f11faf`](https://github.com/dmellok/tesserae/commit/2f11faf6cbf588940676d418742efe724c642056) Merge pull request #712 from dmellok/feat/screen-sheet
+[`a04afd4`](https://github.com/dmellok/tesserae/commit/a04afd4bcadd402686213bea47fb5d0a659770b1) Merge pull request #713 from dmellok/feat/credits-at
 
 ---
 
