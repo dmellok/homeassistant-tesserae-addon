@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.532.0-edge.1796693971, 2026-12-08
+## 0.533.0-edge.1796697470, 2026-12-08
 
-[`94efd8c`](https://github.com/dmellok/tesserae/commit/94efd8c41c5b56974dc74bcc12d5451276c5ecb4) feat(native): pictures that open, a doorbell in three choices, a code to scan
+[`451a506`](https://github.com/dmellok/tesserae/commit/451a50614e76bcb6108ce0183b47b8466d77b8ca) Merge pull request #706 from dmellok/feat/seeed-d1001
 
 ---
 
