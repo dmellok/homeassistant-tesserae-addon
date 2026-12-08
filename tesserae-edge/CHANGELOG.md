@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.531.1-edge.1796687236, 2026-12-07
+## 0.532.0-edge.1796693971, 2026-12-08
 
-[`00b31e3`](https://github.com/dmellok/tesserae/commit/00b31e368d012e5969febc98c1f7caef6c0dc19f) Merge pull request #703 from dmellok/chore/browser-renderer
+[`94efd8c`](https://github.com/dmellok/tesserae/commit/94efd8c41c5b56974dc74bcc12d5451276c5ecb4) feat(native): pictures that open, a doorbell in three choices, a code to scan
 
 ---
 
