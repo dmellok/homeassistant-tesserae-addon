@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.535.0-edge.1796704415, 2026-12-08
+## 0.536.0-edge.1796707787, 2026-12-08
 
-[`086910f`](https://github.com/dmellok/tesserae/commit/086910f4dac8659be9a2f654daf10d733849f35b) Merge pull request #708 from dmellok/feat/live-quality
+[`65125f1`](https://github.com/dmellok/tesserae/commit/65125f1b183c4560d519ddc8f3d629a6b5c3c54b) Merge pull request #710 from dmellok/feat/editor-overhaul
 
 ---
 
