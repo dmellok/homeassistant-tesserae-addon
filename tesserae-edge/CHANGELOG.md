@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.539.1-edge.1796721020, 2026-12-08
+## 0.540.0-edge.1796763595, 2026-12-08
 
-[`4dd3a72`](https://github.com/dmellok/tesserae/commit/4dd3a727b0b9deb5df508eef455074575e73ba68) Merge pull request #714 from dmellok/chore/native-wasm-slides
+[`9c246d3`](https://github.com/dmellok/tesserae/commit/9c246d3a26061545e13a72f91acc34d50fe7698c) feat(native): GitHub sponsors in the sheet's credits; renderer at tesserae-native f9b248f (0.540.0) (#718)
 
 ---
 
