@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.542.0-edge.1796769589, 2026-12-08
+## 0.543.0-edge.1796770665, 2026-12-08
 
-[`7b8bd8e`](https://github.com/dmellok/tesserae/commit/7b8bd8eaa29564b9ef2a8ae98393d10a907e61dd) feat(native): graphs with several series in sources, editor and guide; renderer at tesserae-native 20aee2b (0.542.0) (#720)
+[`1ebee73`](https://github.com/dmellok/tesserae/commit/1ebee730d50cefa2206e6fa54cdea54c3bf799fc) feat(mcp): motion previews, scene warnings, patching and scene files for control panels; tesserae-mcp 0.25.0, renderer at tesserae-native 63d3638 (0.543.0) (#721)
 
 ---
 
