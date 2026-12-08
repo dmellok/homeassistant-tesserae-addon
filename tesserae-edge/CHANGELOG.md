@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.536.0-edge.1796707787, 2026-12-08
+## 0.537.0-edge.1796713077, 2026-12-08
 
-[`65125f1`](https://github.com/dmellok/tesserae/commit/65125f1b183c4560d519ddc8f3d629a6b5c3c54b) Merge pull request #710 from dmellok/feat/editor-overhaul
+[`2439166`](https://github.com/dmellok/tesserae/commit/2439166080eb4053810154855ca8842e8327dada) Merge pull request #711 from dmellok/fix/editor-speed
 
 ---
 
