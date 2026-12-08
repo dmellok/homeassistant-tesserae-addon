@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.540.0-edge.1796763595, 2026-12-08
+## 0.541.0-edge.1796766344, 2026-12-08
 
-[`9c246d3`](https://github.com/dmellok/tesserae/commit/9c246d3a26061545e13a72f91acc34d50fe7698c) feat(native): GitHub sponsors in the sheet's credits; renderer at tesserae-native f9b248f (0.540.0) (#718)
+[`9bcfb48`](https://github.com/dmellok/tesserae/commit/9bcfb484598b80f25553a8edcb0372e4fbac12c0) feat(native): Demo shows a ring where the screen is touched; renderer at tesserae-native 6971397 (0.541.0) (#719)
 
 ---
 
