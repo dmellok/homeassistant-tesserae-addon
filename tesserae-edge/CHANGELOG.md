@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.534.0-edge.1796700229, 2026-12-08
+## 0.535.0-edge.1796704415, 2026-12-08
 
-[`d1896ae`](https://github.com/dmellok/tesserae/commit/d1896ae7da43e58d680bbdab328a7c48d726cb92) Merge pull request #707 from dmellok/feat/screen-turn
+[`086910f`](https://github.com/dmellok/tesserae/commit/086910f4dac8659be9a2f654daf10d733849f35b) Merge pull request #708 from dmellok/feat/live-quality
 
 ---
 
