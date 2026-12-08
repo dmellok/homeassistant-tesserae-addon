@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.533.0-edge.1796697470, 2026-12-08
+## 0.534.0-edge.1796700229, 2026-12-08
 
-[`451a506`](https://github.com/dmellok/tesserae/commit/451a50614e76bcb6108ce0183b47b8466d77b8ca) Merge pull request #706 from dmellok/feat/seeed-d1001
+[`d1896ae`](https://github.com/dmellok/tesserae/commit/d1896ae7da43e58d680bbdab328a7c48d726cb92) Merge pull request #707 from dmellok/feat/screen-turn
 
 ---
 
