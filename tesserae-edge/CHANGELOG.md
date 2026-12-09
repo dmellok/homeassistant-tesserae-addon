@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.545.0-edge.1796777220, 2026-12-09
+## 0.546.0-edge.1796783665, 2026-12-09
 
-[`b9488ff`](https://github.com/dmellok/tesserae/commit/b9488ffaecb062401441102cbf3b446006a60a64) feat(native): convert a source's value, and text that counts to a time; renderer at tesserae-native ceefc5b (0.545.0) (#723)
+[`d1c23b1`](https://github.com/dmellok/tesserae/commit/d1c23b17c85136cac3dc2d2b94d8815c2e5ccdb8) feat(native): sheet touch level and Show touches last; renderer 7701082 (0.546.0) (#724)
 
 ---
 
