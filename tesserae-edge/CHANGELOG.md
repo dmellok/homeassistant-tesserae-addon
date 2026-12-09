@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.544.0-edge.1796774394, 2026-12-09
+## 0.545.0-edge.1796777220, 2026-12-09
 
-[`78913bf`](https://github.com/dmellok/tesserae/commit/78913bf5da3a51b1143cc42e6e5c941b6458df92) feat(native-editor): snapping, tile sizing, align, show when, warnings and play in the control panel editor (0.544.0) (#722)
+[`b9488ff`](https://github.com/dmellok/tesserae/commit/b9488ffaecb062401441102cbf3b446006a60a64) feat(native): convert a source's value, and text that counts to a time; renderer at tesserae-native ceefc5b (0.545.0) (#723)
 
 ---
 
