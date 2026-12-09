@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.543.0-edge.1796770665, 2026-12-08
+## 0.544.0-edge.1796774394, 2026-12-09
 
-[`1ebee73`](https://github.com/dmellok/tesserae/commit/1ebee730d50cefa2206e6fa54cdea54c3bf799fc) feat(mcp): motion previews, scene warnings, patching and scene files for control panels; tesserae-mcp 0.25.0, renderer at tesserae-native 63d3638 (0.543.0) (#721)
+[`78913bf`](https://github.com/dmellok/tesserae/commit/78913bf5da3a51b1143cc42e6e5c941b6458df92) feat(native-editor): snapping, tile sizing, align, show when, warnings and play in the control panel editor (0.544.0) (#722)
 
 ---
 
