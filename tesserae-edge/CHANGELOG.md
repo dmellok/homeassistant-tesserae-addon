@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.546.0-edge.1796783665, 2026-12-09
+## 0.547.0-edge.1796785490, 2026-12-09
 
-[`d1c23b1`](https://github.com/dmellok/tesserae/commit/d1c23b17c85136cac3dc2d2b94d8815c2e5ccdb8) feat(native): sheet touch level and Show touches last; renderer 7701082 (0.546.0) (#724)
+[`3bd376b`](https://github.com/dmellok/tesserae/commit/3bd376bb578466acc58a49adaa9dd7b1bd1af217) feat(native): renderer at tesserae-native c617a35: the wide sheet balances its columns and wraps panel keys into a grid (0.547.0) (#725)
 
 ---
 
