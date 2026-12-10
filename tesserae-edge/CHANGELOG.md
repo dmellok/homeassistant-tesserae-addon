@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.548.0-edge.1796861821, 2026-12-10
+## 0.549.0-edge.1796862586, 2026-12-10
 
-[`55233bb`](https://github.com/dmellok/tesserae/commit/55233bb53923a2e8d17a68b75722d66cb101bd03) feat(native): hand a video camera on at up to 30 pictures a second (0.548.0) (#729)
+[`d5376c5`](https://github.com/dmellok/tesserae/commit/d5376c50785fd5a03868b50bd453cbdc8fa9e188) feat(device-logs): receive the restart note a lit screen sends after a sheet restart (0.549.0) (#730)
 
 ---
 
