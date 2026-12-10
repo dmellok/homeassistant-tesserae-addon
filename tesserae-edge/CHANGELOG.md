@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.558.0-edge.1796892884, 2026-12-10
+## 0.559.0-edge.1796893620, 2026-12-10
 
-[`319ddb0`](https://github.com/dmellok/tesserae/commit/319ddb0f2999b60b4c0bc0e9de8d0cf69f20a710) fix(visionect): size an unlisted sign from its own report; pyvisionect 0.2.0 (#683) (0.558.0) (#742)
+[`109125e`](https://github.com/dmellok/tesserae/commit/109125efff2283c027b2913939e83554916665c1) feat(calendar): events carry their status and description (calendar-schedule#17) (0.559.0) (#743)
 
 ---
 
