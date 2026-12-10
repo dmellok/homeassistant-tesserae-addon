@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.549.0-edge.1796862586, 2026-12-10
+## 0.550.0-edge.1796876136, 2026-12-10
 
-[`d5376c5`](https://github.com/dmellok/tesserae/commit/d5376c50785fd5a03868b50bd453cbdc8fa9e188) feat(device-logs): receive the restart note a lit screen sends after a sheet restart (0.549.0) (#730)
+[`22972c2`](https://github.com/dmellok/tesserae/commit/22972c2f4f332a0b3cca94cd8ec41b9a34ed2eef) fix(native): the editor's preview draws with renderer tesserae-native 3636c11 (0.550.0) (#731)
 
 ---
 
