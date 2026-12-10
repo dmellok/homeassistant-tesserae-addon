@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.553.0-edge.1796889381, 2026-12-10
+## 0.554.0-edge.1796890114, 2026-12-10
 
-[`57007e1`](https://github.com/dmellok/tesserae/commit/57007e112960c7a42f2d9dc8dac4dd34135bd10f) fix(docker): upgrade tzdata in the image on every build (#705) (0.553.0) (#741)
+[`345f68f`](https://github.com/dmellok/tesserae/commit/345f68f2e7d9516e7735e3178b33636f0db7f472) fix(rest): no sidecar warning for a page with nothing to tap (#685) (0.554.0) (#740)
 
 ---
 
