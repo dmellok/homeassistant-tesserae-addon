@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.561.0-edge.1796911572, 2026-12-10
+## 0.562.0-edge.1796912734, 2026-12-10
 
-[`e9e7b46`](https://github.com/dmellok/tesserae/commit/e9e7b46eeb50bd51a4aa15cc5c6e226f877929b9) feat(render): Crisp text (no anti-aliasing), a server-wide switch (#682) (0.561.0) (#747)
+[`fff14cf`](https://github.com/dmellok/tesserae/commit/fff14cf84442d3d3f2f0010e65e3d2aaec60db96) docs: a page for control panels (discussion #715) (0.562.0) (#748)
 
 ---
 
