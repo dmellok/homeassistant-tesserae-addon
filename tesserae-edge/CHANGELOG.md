@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.554.0-edge.1796890114, 2026-12-10
+## 0.555.0-edge.1796890852, 2026-12-10
 
-[`345f68f`](https://github.com/dmellok/tesserae/commit/345f68f2e7d9516e7735e3178b33636f0db7f472) fix(rest): no sidecar warning for a page with nothing to tap (#685) (0.554.0) (#740)
+[`72e380c`](https://github.com/dmellok/tesserae/commit/72e380c7656677f7ba7168030a10757ff199bca8) fix(secrets): setting TESSERAE_SECRET_KEY later keeps the stored secrets (#717) (0.555.0) (#739)
 
 ---
 
