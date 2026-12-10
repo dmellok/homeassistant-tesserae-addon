@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.547.0-edge.1796804592, 2026-12-09
+## 0.548.0-edge.1796861821, 2026-12-10
 
-[`3fa050b`](https://github.com/dmellok/tesserae/commit/3fa050bfe895d45a0e5d68a94268d42322f0b9dc) chore: release 0.547.0 (#727)
+[`55233bb`](https://github.com/dmellok/tesserae/commit/55233bb53923a2e8d17a68b75722d66cb101bd03) feat(native): hand a video camera on at up to 30 pictures a second (0.548.0) (#729)
 
 ---
 
