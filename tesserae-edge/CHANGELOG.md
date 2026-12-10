@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.550.0-edge.1796876136, 2026-12-10
+## 0.551.0-edge.1796877186, 2026-12-10
 
-[`22972c2`](https://github.com/dmellok/tesserae/commit/22972c2f4f332a0b3cca94cd8ec41b9a34ed2eef) fix(native): the editor's preview draws with renderer tesserae-native 3636c11 (0.550.0) (#731)
+[`5e75936`](https://github.com/dmellok/tesserae/commit/5e759363dfa0816538f50e48b4589a809ca4a05a) chore: release 0.551.0 (#733)
 
 ---
 
