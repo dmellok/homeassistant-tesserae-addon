@@ -1,5 +1,5 @@
 name: Tesserae Edge
-version: "0.559.0-edge.1796893620"
+version: "0.560.0-edge.1796903990"
 slug: tesserae_edge
 description: "EDGE channel — auto-built from every commit on Tesserae's main branch. Expect breakage. Use Tesserae (stable) for anything you depend on."
 url: https://github.com/dmellok/tesserae

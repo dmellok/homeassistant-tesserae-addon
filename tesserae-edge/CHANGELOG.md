@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.559.0-edge.1796893620, 2026-12-10
+## 0.560.0-edge.1796903990, 2026-12-10
 
-[`109125e`](https://github.com/dmellok/tesserae/commit/109125efff2283c027b2913939e83554916665c1) feat(calendar): events carry their status and description (calendar-schedule#17) (0.559.0) (#743)
+[`4c39cae`](https://github.com/dmellok/tesserae/commit/4c39caec43d8e87279d56fe3cc17e36c06045de1) fix(docker): Playwright 1.65.3, so the renderer knows this year's zone changes (#705) (0.560.0) (#745)
 
 ---
 
