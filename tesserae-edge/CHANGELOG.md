@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.557.0-edge.1796892208, 2026-12-10
+## 0.558.0-edge.1796892884, 2026-12-10
 
-[`fda7e9d`](https://github.com/dmellok/tesserae/commit/fda7e9d3759ffea3479081066870aae58c210bb1) feat(gtfs): Show times as clock time, for panels that don't redraw every minute (#701) (0.557.0) (#738)
+[`319ddb0`](https://github.com/dmellok/tesserae/commit/319ddb0f2999b60b4c0bc0e9de8d0cf69f20a710) fix(visionect): size an unlisted sign from its own report; pyvisionect 0.2.0 (#683) (0.558.0) (#742)
 
 ---
 
