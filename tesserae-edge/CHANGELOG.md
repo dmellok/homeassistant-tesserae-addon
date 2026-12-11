@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.565.0-edge.1796973490, 2026-12-11
+## 0.566.0-edge.1796980242, 2026-12-11
 
-[`89537f3`](https://github.com/dmellok/tesserae/commit/89537f39ca1372d7b0320d81fae799b606dbc9fe) feat(native): renderer at tesserae-native b47a10b in the editor preview (0.565.0) (#751)
+[`5afb39e`](https://github.com/dmellok/tesserae/commit/5afb39e4a5d8c53af9c7cfd1877509d396e4cf8e) feat(native): a thumb on a bar; renderer at tesserae-native 120a684 in the editor preview (0.566.0) (#752)
 
 ---
 
