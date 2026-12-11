@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.566.0-edge.1796980242, 2026-12-11
+## 0.567.0-edge.1796984056, 2026-12-11
 
-[`5afb39e`](https://github.com/dmellok/tesserae/commit/5afb39e4a5d8c53af9c7cfd1877509d396e4cf8e) feat(native): a thumb on a bar; renderer at tesserae-native 120a684 in the editor preview (0.566.0) (#752)
+[`c97a687`](https://github.com/dmellok/tesserae/commit/c97a687daf6c7aa872037994003e705a35927057) fix(ui): "Restart required" wording without "top bar"; new-devices notice fits the sidebar (0.567.0) (#753)
 
 ---
 
