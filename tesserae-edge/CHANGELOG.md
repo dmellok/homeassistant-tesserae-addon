@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.567.0-edge.1796984056, 2026-12-11
+## 0.568.0-edge.1797028186, 2026-12-11
 
-[`c97a687`](https://github.com/dmellok/tesserae/commit/c97a687daf6c7aa872037994003e705a35927057) fix(ui): "Restart required" wording without "top bar"; new-devices notice fits the sidebar (0.567.0) (#753)
+[`a453d19`](https://github.com/dmellok/tesserae/commit/a453d190c14a9fcff4eb30ab11558912cb32a77b) fix(editor): a code block's data source can be set to "API URL (no widget)" (0.568.0) (#757)
 
 ---
 
