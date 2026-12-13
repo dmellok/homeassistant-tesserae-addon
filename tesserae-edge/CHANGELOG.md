@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.569.0-edge.1797155073, 2026-12-13
+## 0.570.0-edge.1797156035, 2026-12-13
 
-[`ab9a4b8`](https://github.com/dmellok/tesserae/commit/ab9a4b8a5762c3da3d82108a7dbd03d9f6d922f2) fix(ha_history): an unavailable sensor no longer blanks the whole widget (0.569.0) (#763)
+[`9af6ea1`](https://github.com/dmellok/tesserae/commit/9af6ea15aab0f07be001b2de3e17787dc7c1fb62) fix(renderer): honour keep_browser_warm across all routes (#696)
 
 ---
 
