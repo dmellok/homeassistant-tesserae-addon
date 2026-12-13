@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.568.0-edge.1797028186, 2026-12-11
+## 0.569.0-edge.1797155073, 2026-12-13
 
-[`a453d19`](https://github.com/dmellok/tesserae/commit/a453d190c14a9fcff4eb30ab11558912cb32a77b) fix(editor): a code block's data source can be set to "API URL (no widget)" (0.568.0) (#757)
+[`ab9a4b8`](https://github.com/dmellok/tesserae/commit/ab9a4b8a5762c3da3d82108a7dbd03d9f6d922f2) fix(ha_history): an unavailable sensor no longer blanks the whole widget (0.569.0) (#763)
 
 ---
 
