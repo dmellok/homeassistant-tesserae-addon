@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.572.0-edge.1797201971, 2026-12-13
+## 0.573.0-edge.1797203209, 2026-12-13
 
-[`4e32e84`](https://github.com/dmellok/tesserae/commit/4e32e84820871dd026ceed967e62ec6506603637) fix(native): a screen drawing a scene keeps quiet hours (#766)
+[`6f50855`](https://github.com/dmellok/tesserae/commit/6f50855fe426abb1abcadfbc014b643bd13236f4) feat(ha_todo): choose and order items by due date (0.573.0) (#770)
 
 ---
 
