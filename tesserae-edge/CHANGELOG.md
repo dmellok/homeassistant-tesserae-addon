@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.571.0-edge.1797157124, 2026-12-13
+## 0.572.0-edge.1797200056, 2026-12-13
 
-[`aba901c`](https://github.com/dmellok/tesserae/commit/aba901c2bef6d769254a8714a28ed667f5b9c9a6) feat(renderers): saturation and profile tone on the CircuitPython renderers; contrast keeps colour (0.571.0) (#759)
+[`cc04e96`](https://github.com/dmellok/tesserae/commit/cc04e969c1bac8698812b4ce2cdb9f79cb5f21d3) feat(hardware): add the Guition JC8012P4A1 V1 colour touch panel (0.572.0) (#764)
 
 ---
 
