@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.570.0-edge.1797156035, 2026-12-13
+## 0.571.0-edge.1797157124, 2026-12-13
 
-[`9af6ea1`](https://github.com/dmellok/tesserae/commit/9af6ea15aab0f07be001b2de3e17787dc7c1fb62) fix(renderer): honour keep_browser_warm across all routes (#696)
+[`aba901c`](https://github.com/dmellok/tesserae/commit/aba901c2bef6d769254a8714a28ed667f5b9c9a6) feat(renderers): saturation and profile tone on the CircuitPython renderers; contrast keeps colour (0.571.0) (#759)
 
 ---
 
