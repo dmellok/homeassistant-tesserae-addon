@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.574.0-edge.1797208527, 2026-12-14
+## 0.574.0-edge.1797210833, 2026-12-14
 
-[`8d46432`](https://github.com/dmellok/tesserae/commit/8d464324deac846387b8d3ef9c8785ef1f64cb32) feat(hardware): Guition ESP32-S3-4848S040 and Elecrow CrowPanel Advance 7.0 (0.574.0) (#771)
+[`944eca2`](https://github.com/dmellok/tesserae/commit/944eca28b39402d5fc291a63a027fcb83d963708) chore: release 0.574.0 (#772)
 
 ---
 
