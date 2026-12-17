@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.575.0-edge.1797546355, 2026-12-17
+## 0.575.0-edge.1797548200, 2026-12-17
 
-[`8bbfccd`](https://github.com/dmellok/tesserae/commit/8bbfccda44fc8fe4a89e76c42a040331c1c402c5) feat(agent): show the MCP token again from the Agent page (0.575.0) (#780)
+[`c0e2514`](https://github.com/dmellok/tesserae/commit/c0e2514b1959bee80e2716ba1aa61fe446eebb10) fix(types): annotate four lines mypy 2.5.0 no longer infers (#783)
 
 ---
 
