@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.574.1-edge.1797287192, 2026-12-14
+## 0.575.0-edge.1797546355, 2026-12-17
 
-[`9c966c6`](https://github.com/dmellok/tesserae/commit/9c966c68d46702d144a438aaf58c2233578fa060) fix(updater): fetch Chromium when an update moves Playwright (0.574.1) (#776)
+[`8bbfccd`](https://github.com/dmellok/tesserae/commit/8bbfccda44fc8fe4a89e76c42a040331c1c402c5) feat(agent): show the MCP token again from the Agent page (0.575.0) (#780)
 
 ---
 
