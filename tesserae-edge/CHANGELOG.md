@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.576.0-edge.1797549721, 2026-12-17
+## 0.576.0-edge.1797551197, 2026-12-17
 
-[`09e000d`](https://github.com/dmellok/tesserae/commit/09e000d41f7c32db491c9f44248a4029dc65b36b) feat(companion): preview native panels on paired displays (0.576.0) (#774)
+[`767f813`](https://github.com/dmellok/tesserae/commit/767f8131a8942c8bbe95334800e0d0ec1a207f18) feat(hardware): Elecrow CrowPanel 7.0 (Basic) (#785)
 
 ---
 
