@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.575.0-edge.1797548200, 2026-12-17
+## 0.576.0-edge.1797549721, 2026-12-17
 
-[`c0e2514`](https://github.com/dmellok/tesserae/commit/c0e2514b1959bee80e2716ba1aa61fe446eebb10) fix(types): annotate four lines mypy 2.5.0 no longer infers (#783)
+[`09e000d`](https://github.com/dmellok/tesserae/commit/09e000d41f7c32db491c9f44248a4029dc65b36b) feat(companion): preview native panels on paired displays (0.576.0) (#774)
 
 ---
 
