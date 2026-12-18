@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.578.0-edge.1797555301, 2026-12-18
+## 0.579.0-edge.1797556691, 2026-12-18
 
-[`9d3fcd2`](https://github.com/dmellok/tesserae/commit/9d3fcd2fbb497d90a244963c3b8c31349240edfa) feat(native): renderer 2ba78e6 in the preview, with its new scene keys in the guide (#789)
+[`62dc47e`](https://github.com/dmellok/tesserae/commit/62dc47e5a385db880938e49719a85b6171dba60b) feat(buttons): a button named power advances the rotation by default (#790)
 
 ---
 
