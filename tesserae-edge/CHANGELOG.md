@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.0-edge.1797556691, 2026-12-18
+## 0.579.0-edge.1797650755, 2026-12-19
 
-[`62dc47e`](https://github.com/dmellok/tesserae/commit/62dc47e5a385db880938e49719a85b6171dba60b) feat(buttons): a button named power advances the rotation by default (#790)
+[`57eb059`](https://github.com/dmellok/tesserae/commit/57eb0593c04c1daee8e64554e5ecf5b8decb8ddb) chore: release 0.579.0; What's new entries for this release (#792)
 
 ---
 
