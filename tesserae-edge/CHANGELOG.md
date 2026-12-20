@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.1-edge.1797711293, 2026-12-19
+## 0.579.2-edge.1797807164, 2026-12-20
 
-[`77aab89`](https://github.com/dmellok/tesserae/commit/77aab89cd4e0d1e45b5b61579bb84b5fc997abcb) fix(lineups): smart sync sends the next step to a display that wakes on its boundary (#795)
+[`53f0746`](https://github.com/dmellok/tesserae/commit/53f0746aaca19ef873e6007fb5aa59a740d2ac3f) fix(lineups): a lineup with keep-ready off draws each dashboard again at its turn (#796)
 
 ---
 
