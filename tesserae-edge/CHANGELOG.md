@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.2-edge.1797807164, 2026-12-20
+## 0.579.3-edge.1797932478, 2026-12-22
 
-[`53f0746`](https://github.com/dmellok/tesserae/commit/53f0746aaca19ef873e6007fb5aa59a740d2ac3f) fix(lineups): a lineup with keep-ready off draws each dashboard again at its turn (#796)
+[`1110dc8`](https://github.com/dmellok/tesserae/commit/1110dc840a4ecb7ab39008fdd26f05151d1f3d5f) fix(rest): a display that polls the server's own address gets its picture there (#802)
 
 ---
 
