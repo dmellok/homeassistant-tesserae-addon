@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.3-edge.1798226951, 2026-12-25
+## 0.579.3-edge.1798227834, 2026-12-25
 
-[`4a1f663`](https://github.com/dmellok/tesserae/commit/4a1f663c8b33fc349903210327dd5e57e25dc766) feat(companion): switch a display between frames and its saved native panel (#800)
+[`c529512`](https://github.com/dmellok/tesserae/commit/c52951291527877f38e6fc18414a6326ef2be689) feat(trmnl): a button press goes on to the next dashboard (#801) (#807)
 
 ---
 
