@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.6-edge.1798235322, 2026-12-25
+## 0.580.0-edge.1798237390, 2026-12-25
 
-[`aa4b4bf`](https://github.com/dmellok/tesserae/commit/aa4b4bfa7e47c73449ceaed58ad3e74d436b5802) fix(status): the firmware mark is about the display the bar is sent to (#817)
+[`8449622`](https://github.com/dmellok/tesserae/commit/84496221ab4e6071e01e19c634adbeefad2e3d83) chore: release 0.580.0; What's new entries for this release (#818)
 
 ---
 
