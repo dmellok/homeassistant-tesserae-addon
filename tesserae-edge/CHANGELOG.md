@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.3-edge.1797932478, 2026-12-22
+## 0.579.3-edge.1798226226, 2026-12-25
 
-[`1110dc8`](https://github.com/dmellok/tesserae/commit/1110dc840a4ecb7ab39008fdd26f05151d1f3d5f) fix(rest): a display that polls the server's own address gets its picture there (#802)
+[`39fa84f`](https://github.com/dmellok/tesserae/commit/39fa84f326e96a4d44438ff46a141ae0f74accbf) ci(security): pass over the Pillow ImageMath advisory until a fixed release is out (#813)
 
 ---
 
