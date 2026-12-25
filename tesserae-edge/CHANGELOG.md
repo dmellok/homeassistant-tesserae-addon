@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.3-edge.1798228624, 2026-12-25
+## 0.579.4-edge.1798229342, 2026-12-25
 
-[`e98d7b5`](https://github.com/dmellok/tesserae/commit/e98d7b5d35f8a784f850079036ee1abd8030e28c) fix(quiet hours): sleep through a window that starts before the next wake (#810)
+[`07390e9`](https://github.com/dmellok/tesserae/commit/07390e9770f66bf6e4524dba3e74e0eeb3a0e080) chore: bump to 0.579.4 (TRMNL wake interval and button, Companion display mode, quiet hours planned wake) (#814)
 
 ---
 
