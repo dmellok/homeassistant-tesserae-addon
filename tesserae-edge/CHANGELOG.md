@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.3-edge.1798227834, 2026-12-25
+## 0.579.3-edge.1798228624, 2026-12-25
 
-[`c529512`](https://github.com/dmellok/tesserae/commit/c52951291527877f38e6fc18414a6326ef2be689) feat(trmnl): a button press goes on to the next dashboard (#801) (#807)
+[`e98d7b5`](https://github.com/dmellok/tesserae/commit/e98d7b5d35f8a784f850079036ee1abd8030e28c) fix(quiet hours): sleep through a window that starts before the next wake (#810)
 
 ---
 
