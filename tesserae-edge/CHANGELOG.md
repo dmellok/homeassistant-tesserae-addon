@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.5-edge.1798230786, 2026-12-25
+## 0.579.6-edge.1798235322, 2026-12-25
 
-[`b4a104a`](https://github.com/dmellok/tesserae/commit/b4a104a3345e74be6a7e8d061cb28c71424f3e80) fix(ha_history): space the chart's points by the time they were taken (#798) (#808)
+[`aa4b4bf`](https://github.com/dmellok/tesserae/commit/aa4b4bfa7e47c73449ceaed58ad3e74d436b5802) fix(status): the firmware mark is about the display the bar is sent to (#817)
 
 ---
 
