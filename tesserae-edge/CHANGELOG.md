@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.579.4-edge.1798229342, 2026-12-25
+## 0.579.5-edge.1798230786, 2026-12-25
 
-[`07390e9`](https://github.com/dmellok/tesserae/commit/07390e9770f66bf6e4524dba3e74e0eeb3a0e080) chore: bump to 0.579.4 (TRMNL wake interval and button, Companion display mode, quiet hours planned wake) (#814)
+[`b4a104a`](https://github.com/dmellok/tesserae/commit/b4a104a3345e74be6a7e8d061cb28c71424f3e80) fix(ha_history): space the chart's points by the time they were taken (#798) (#808)
 
 ---
 
