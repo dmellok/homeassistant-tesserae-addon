@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798358653, 2026-12-27
+## 0.581.0-edge.1798368678, 2026-12-27
 
-[`425a913`](https://github.com/dmellok/tesserae/commit/425a9138a5d8ba0b7c0098f29ed3ef403d100dfb) feat: release Studio control panels in Tesserae 0.581.0 (#823)
+[`3e8e3e7`](https://github.com/dmellok/tesserae/commit/3e8e3e74439a3a9274d6cc9ad96636027351664e) feat: add an Avalue EPD-42S / EPD-42T display profile (#824)
 
 ---
 
