@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798368678, 2026-12-27
+## 0.581.0-edge.1798408731, 2026-12-27
 
-[`3e8e3e7`](https://github.com/dmellok/tesserae/commit/3e8e3e74439a3a9274d6cc9ad96636027351664e) feat: add an Avalue EPD-42S / EPD-42T display profile (#824)
+[`27d9b50`](https://github.com/dmellok/tesserae/commit/27d9b5091708d6749d30a925dea542df29306b7f) feat(ui): unify self-hosted navigation and add expandable dashboard and display lists
 
 ---
 
