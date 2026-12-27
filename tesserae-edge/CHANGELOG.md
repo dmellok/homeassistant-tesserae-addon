@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798408731, 2026-12-27
+## 0.581.0-edge.1798409595, 2026-12-27
 
-[`27d9b50`](https://github.com/dmellok/tesserae/commit/27d9b5091708d6749d30a925dea542df29306b7f) feat(ui): unify self-hosted navigation and add expandable dashboard and display lists
+[`191fd5d`](https://github.com/dmellok/tesserae/commit/191fd5de19655176f965a4b25169a0c94bbc1331) feat(ui): add a dedicated Control panels library with interactive previews and schedules
 
 ---
 
