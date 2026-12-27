@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.580.0-edge.1798237390, 2026-12-25
+## 0.581.0-edge.1798358653, 2026-12-27
 
-[`8449622`](https://github.com/dmellok/tesserae/commit/84496221ab4e6071e01e19c634adbeefad2e3d83) chore: release 0.580.0; What's new entries for this release (#818)
+[`425a913`](https://github.com/dmellok/tesserae/commit/425a9138a5d8ba0b7c0098f29ed3ef403d100dfb) feat: release Studio control panels in Tesserae 0.581.0 (#823)
 
 ---
 
