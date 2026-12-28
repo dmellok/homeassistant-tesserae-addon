@@ -26,12 +26,11 @@ ports_description:
   "8765/tcp": Tesserae Edge API + TRMNL BYOS HTTP endpoint (host port 8766)
   "11113/tcp": Visionect signs (Joan). Off by default; set a host port to use it.
 homeassistant_api: false
-# hassio_api: true lets Tesserae call back to HA Supervisor's local
-# add-on API. We use exactly one endpoint — ``network/info`` — to
-# resolve the host's LAN IP at startup so panels on the LAN have a
-# reachable address to fetch render frames from (rather than the
-# docker bridge IP they'd otherwise see).
+# Supervisor provides network/info for the host address and services/mqtt
+# for optional broker discovery when no username is configured.
 hassio_api: true
+services:
+  - mqtt:want
 host_network: false
 map:
   - share:rw
