@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798431799, 2026-12-28
+## 0.581.0-edge.1798432257, 2026-12-28
 
-[`a382dc7`](https://github.com/dmellok/tesserae/commit/a382dc7e278f76b5e51daada467463d9f903f99e) Merge pull request #831 from dmellok/integrate/gtfs-arrivals
+[`f145c3e`](https://github.com/dmellok/tesserae/commit/f145c3e88318fc418462e59c8e6e91d4327c5b5a) Merge pull request #832 from dmellok/integrate/gallery-split
 
 ---
 
