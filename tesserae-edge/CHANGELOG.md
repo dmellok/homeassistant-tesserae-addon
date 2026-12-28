@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798409595, 2026-12-27
+## 0.581.0-edge.1798417617, 2026-12-28
 
-[`191fd5d`](https://github.com/dmellok/tesserae/commit/191fd5de19655176f965a4b25169a0c94bbc1331) feat(ui): add a dedicated Control panels library with interactive previews and schedules
+[`c27267c`](https://github.com/dmellok/tesserae/commit/c27267cbc50350ae39190218f3336052b3a17ff6) Merge pull request #826 from dmellok/feat/xiao-epaper-709
 
 ---
 
