@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798432257, 2026-12-28
+## 0.581.0-edge.1798434288, 2026-12-28
 
-[`f145c3e`](https://github.com/dmellok/tesserae/commit/f145c3e88318fc418462e59c8e6e91d4327c5b5a) Merge pull request #832 from dmellok/integrate/gallery-split
+[`d11450b`](https://github.com/dmellok/tesserae/commit/d11450b7e74f497413eac26534674290de9fbd2c) Merge pull request #833 from dmellok/fix/slider-structured-interact
 
 ---
 
