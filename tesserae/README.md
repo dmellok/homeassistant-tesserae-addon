@@ -18,8 +18,8 @@ KOReader or a TRMNL device (HTTP).
 |---|---|---|
 | `mqtt_host` | `core-mosquitto` | HA's bundled Mosquitto. Override if you use an external broker. |
 | `mqtt_port` | `1883` | Standard MQTT port. |
-| `mqtt_username` | (empty) | Set this + `mqtt_password` if your broker requires auth. |
-| `mqtt_password` | (empty) | Stored encrypted in HA Supervisor's secrets. |
+| `mqtt_username` | (empty) | Leave blank to use Supervisor's credentials for the Mosquitto broker app on the default host. Enter a username to use your own credentials. |
+| `mqtt_password` | (empty) | Leave blank for automatic setup. Otherwise enter the password for your broker account. |
 | `log_level` | `info` | One of `trace` / `debug` / `info` / `notice` / `warning` / `error` / `fatal`. |
 
 ## Storage

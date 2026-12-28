@@ -26,7 +26,9 @@ reachable via the HA sidebar through ingress.
 ## Configuration
 
 Identical to the stable add-on. See the `tesserae/` README in the
-parent repository for the options.
+parent repository for the options. With the Mosquitto broker app and
+the default host, leave both MQTT credentials blank for automatic setup
+through Supervisor.
 
 ## Update cadence
 
