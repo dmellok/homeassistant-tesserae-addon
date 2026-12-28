@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798420184, 2026-12-28
+## 0.581.0-edge.1798431799, 2026-12-28
 
-[`782b724`](https://github.com/dmellok/tesserae/commit/782b72475d073748560e544c139774e091a3376e) Merge pull request #827 from dmellok/fix/lineups-pill-hit-testing
+[`a382dc7`](https://github.com/dmellok/tesserae/commit/a382dc7e278f76b5e51daada467463d9f903f99e) Merge pull request #831 from dmellok/integrate/gtfs-arrivals
 
 ---
 
