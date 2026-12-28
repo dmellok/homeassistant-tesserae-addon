@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798438258, 2026-12-28
+## 0.581.0-edge.1798441210, 2026-12-28
 
-[`d3bc6c2`](https://github.com/dmellok/tesserae/commit/d3bc6c2f5fc19cc20c95a3b3ac3f8db2e16ab565) Merge pull request #841 from dmellok/fix/lineup-priority-and-ha-selection
+[`0e29443`](https://github.com/dmellok/tesserae/commit/0e294438b60f2947d0eaa5f6f3fd05d1a0b809df) Merge pull request #838 from dmellok/feat/sticky-button-wake
 
 ---
 
