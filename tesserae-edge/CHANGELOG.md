@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798417617, 2026-12-28
+## 0.581.0-edge.1798420184, 2026-12-28
 
-[`c27267c`](https://github.com/dmellok/tesserae/commit/c27267cbc50350ae39190218f3336052b3a17ff6) Merge pull request #826 from dmellok/feat/xiao-epaper-709
+[`782b724`](https://github.com/dmellok/tesserae/commit/782b72475d073748560e544c139774e091a3376e) Merge pull request #827 from dmellok/fix/lineups-pill-hit-testing
 
 ---
 
