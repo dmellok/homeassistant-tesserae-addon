@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.582.0-edge.1798451975, 2026-12-28
+## 0.583.0-edge.1798496114, 2026-12-28
 
-[`952859f`](https://github.com/dmellok/tesserae/commit/952859fc24388fbd0e9dec581aaac6bb03b87dc9) Merge pull request #844 from dmellok/docs/visual-readme
+[`69dd3d8`](https://github.com/dmellok/tesserae/commit/69dd3d8e36814780eb91e0b06c17bb502531d6a9) Merge pull request #847 from dmellok/feat/widget-polish
 
 ---
 
