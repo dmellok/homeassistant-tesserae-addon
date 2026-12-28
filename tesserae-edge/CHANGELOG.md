@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798442785, 2026-12-28
+## 0.581.0-edge.1798444855, 2026-12-28
 
-[`6159733`](https://github.com/dmellok/tesserae/commit/61597331ef0766c02368857b71d9beb09ad417af) Merge pull request #840 from dmellok/feat/widget-map-option
+[`7d3d406`](https://github.com/dmellok/tesserae/commit/7d3d4068e17fdca2b107a86a419aa0ec99630dbc) Merge pull request #843 from charmmmz/feat/per-control-touch-feedback
 
 ---
 
