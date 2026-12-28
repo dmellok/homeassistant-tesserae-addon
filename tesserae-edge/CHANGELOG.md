@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.581.0-edge.1798434288, 2026-12-28
+## 0.581.0-edge.1798438258, 2026-12-28
 
-[`d11450b`](https://github.com/dmellok/tesserae/commit/d11450b7e74f497413eac26534674290de9fbd2c) Merge pull request #833 from dmellok/fix/slider-structured-interact
+[`d3bc6c2`](https://github.com/dmellok/tesserae/commit/d3bc6c2f5fc19cc20c95a3b3ac3f8db2e16ab565) Merge pull request #841 from dmellok/fix/lineup-priority-and-ha-selection
 
 ---
 
