@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798536706, 2026-12-29
+## 0.583.0-edge.1798539743, 2026-12-29
 
-[`e123fa9`](https://github.com/dmellok/tesserae/commit/e123fa9a8bf8e741073b013cdeeb4deff8dc3515) Report Anthropic failures clearly in Tess settings, drafts and MCP chat
+[`4b28260`](https://github.com/dmellok/tesserae/commit/4b282609cc71d99154281249f6d3557117455f4d) Connect Tess to Ollama and compatible local models for drafts and approved MCP actions
 
 ---
 
