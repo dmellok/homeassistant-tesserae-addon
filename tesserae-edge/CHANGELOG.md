@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798517864, 2026-12-29
+## 0.583.0-edge.1798520549, 2026-12-29
 
-[`a5e61fa`](https://github.com/dmellok/tesserae/commit/a5e61fa0d91085b4f05ea631df97b69f35ac4f5f) Merge live Canvas editing and Markdown replies in Tess
+[`9466acc`](https://github.com/dmellok/tesserae/commit/9466acce1af2e657e6fafa95e741693a6028c166) Merge mobile navigation and the optional animated Tess cat face
 
 ---
 
