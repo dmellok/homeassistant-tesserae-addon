@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798533005, 2026-12-29
+## 0.583.0-edge.1798536706, 2026-12-29
 
-[`3daae21`](https://github.com/dmellok/tesserae/commit/3daae21dacada50ae788ea4b8b6ddb2239462096) Release Tesserae 0.583.0 with Tess in Canvas, USB setup and a New Year thank-you
+[`e123fa9`](https://github.com/dmellok/tesserae/commit/e123fa9a8bf8e741073b013cdeeb4deff8dc3515) Report Anthropic failures clearly in Tess settings, drafts and MCP chat
 
 ---
 
