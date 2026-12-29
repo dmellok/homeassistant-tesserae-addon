@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.584.0-edge.1798543498, 2026-12-29
+## 0.585.0-edge.1798582493, 2026-12-29
 
-[`6499070`](https://github.com/dmellok/tesserae/commit/6499070b55b8ba8e5853670a23cbc9fbf851ce99) Release Tesserae 0.584.0 with local models, solid calibration swatches and PicPak Chroma 16 in MCP
+[`0359a80`](https://github.com/dmellok/tesserae/commit/0359a801973f3682c9480f36ca80f05466b1f76f) feat(native): widgets can ship a native face, offered in the control panel editor; 0.585.0 (#852)
 
 ---
 
