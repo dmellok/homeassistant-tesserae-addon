@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798539743, 2026-12-29
+## 0.584.0-edge.1798543498, 2026-12-29
 
-[`4b28260`](https://github.com/dmellok/tesserae/commit/4b282609cc71d99154281249f6d3557117455f4d) Connect Tess to Ollama and compatible local models for drafts and approved MCP actions
+[`6499070`](https://github.com/dmellok/tesserae/commit/6499070b55b8ba8e5853670a23cbc9fbf851ce99) Release Tesserae 0.584.0 with local models, solid calibration swatches and PicPak Chroma 16 in MCP
 
 ---
 
