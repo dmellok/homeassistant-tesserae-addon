@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.586.0-edge.1798584058, 2026-12-29
+## 0.586.0-edge.1798585269, 2026-12-29
 
-[`a85847a`](https://github.com/dmellok/tesserae/commit/a85847afc520846b769429e9cf8aff2702b19225) feat(store): a Native face badge and filter in Browse, from a native block on a catalogue entry; 0.586.0 (#854)
+[`640ce0c`](https://github.com/dmellok/tesserae/commit/640ce0c15b5e3d68d4b59459531b416b04e3cd75) Release Tesserae 0.586.0 with native widget faces and a Native face filter in Browse (#855)
 
 ---
 
