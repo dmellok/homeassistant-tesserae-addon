@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798496114, 2026-12-28
+## 0.583.0-edge.1798512205, 2026-12-29
 
-[`69dd3d8`](https://github.com/dmellok/tesserae/commit/69dd3d8e36814780eb91e0b06c17bb502531d6a9) Merge pull request #847 from dmellok/feat/widget-polish
+[`029cdbf`](https://github.com/dmellok/tesserae/commit/029cdbf2de634b42ab2964826c3a20515095a922) Merge Sketch, Tess chat and guided display setup
 
 ---
 
