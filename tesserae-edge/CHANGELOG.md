@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798514133, 2026-12-29
+## 0.583.0-edge.1798515211, 2026-12-29
 
-[`3423005`](https://github.com/dmellok/tesserae/commit/34230056453c81611f926cd1bae2a1ca0fd3fa7f) Merge optional auto-approval for Tess MCP actions
+[`d9b7f0a`](https://github.com/dmellok/tesserae/commit/d9b7f0a350247a67925025636394c253300230d5) Merge provider setup for Tess without local chat
 
 ---
 
