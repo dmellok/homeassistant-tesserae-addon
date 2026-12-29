@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798515211, 2026-12-29
+## 0.583.0-edge.1798515986, 2026-12-29
 
-[`d9b7f0a`](https://github.com/dmellok/tesserae/commit/d9b7f0a350247a67925025636394c253300230d5) Merge provider setup for Tess without local chat
+[`3e08ee8`](https://github.com/dmellok/tesserae/commit/3e08ee845c77c5d24e92df1ced1d767565637efa) Merge model selection and longer MCP runs for Tess
 
 ---
 
