@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798513846, 2026-12-29
+## 0.583.0-edge.1798514133, 2026-12-29
 
-[`39a4374`](https://github.com/dmellok/tesserae/commit/39a4374d7b0895ec5031119a5edfa23f592a43ca) Merge opt-in MCP tools for Tess and OpenAI chat diagnostics
+[`3423005`](https://github.com/dmellok/tesserae/commit/34230056453c81611f926cd1bae2a1ca0fd3fa7f) Merge optional auto-approval for Tess MCP actions
 
 ---
 
