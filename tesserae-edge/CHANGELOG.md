@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798523842, 2026-12-29
+## 0.583.0-edge.1798531662, 2026-12-29
 
-[`e581477`](https://github.com/dmellok/tesserae/commit/e58147733eb79a8c2241520ee4fb3c1b82fe9d70) Merge Tess design questions, image references, illustrated starters and pop-out chat
+[`96082b5`](https://github.com/dmellok/tesserae/commit/96082b553d20fd4a2e687fe14c020d14ea32829f) Merge pull request #845 from bablokb/mastering_scheduling
 
 ---
 
