@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798520549, 2026-12-29
+## 0.583.0-edge.1798523842, 2026-12-29
 
-[`9466acc`](https://github.com/dmellok/tesserae/commit/9466acce1af2e657e6fafa95e741693a6028c166) Merge mobile navigation and the optional animated Tess cat face
+[`e581477`](https://github.com/dmellok/tesserae/commit/e58147733eb79a8c2241520ee4fb3c1b82fe9d70) Merge Tess design questions, image references, illustrated starters and pop-out chat
 
 ---
 
