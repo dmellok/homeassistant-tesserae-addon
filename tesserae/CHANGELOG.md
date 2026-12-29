@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.584.0, 2026-12-29
+## 0.586.0, 2026-12-29
 
-Tracks Tesserae [v0.584.0](https://github.com/dmellok/tesserae/releases/tag/v0.584.0).
+Tracks Tesserae [v0.586.0](https://github.com/dmellok/tesserae/releases/tag/v0.586.0).
 See the linked release notes for what changed.
 
 ---
