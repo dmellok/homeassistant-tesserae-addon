@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798531662, 2026-12-29
+## 0.583.0-edge.1798533005, 2026-12-29
 
-[`96082b5`](https://github.com/dmellok/tesserae/commit/96082b553d20fd4a2e687fe14c020d14ea32829f) Merge pull request #845 from bablokb/mastering_scheduling
+[`3daae21`](https://github.com/dmellok/tesserae/commit/3daae21dacada50ae788ea4b8b6ddb2239462096) Release Tesserae 0.583.0 with Tess in Canvas, USB setup and a New Year thank-you
 
 ---
 
