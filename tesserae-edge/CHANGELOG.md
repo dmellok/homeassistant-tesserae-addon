@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.583.0-edge.1798515986, 2026-12-29
+## 0.583.0-edge.1798517864, 2026-12-29
 
-[`3e08ee8`](https://github.com/dmellok/tesserae/commit/3e08ee845c77c5d24e92df1ced1d767565637efa) Merge model selection and longer MCP runs for Tess
+[`a5e61fa`](https://github.com/dmellok/tesserae/commit/a5e61fa0d91085b4f05ea631df97b69f35ac4f5f) Merge live Canvas editing and Markdown replies in Tess
 
 ---
 
