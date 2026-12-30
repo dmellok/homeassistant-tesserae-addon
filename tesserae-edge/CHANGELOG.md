@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.586.0-edge.1798597035, 2026-12-30
+## 0.586.0-edge.1798664133, 2026-12-30
 
-[`60c3448`](https://github.com/dmellok/tesserae/commit/60c34485ba66826b913b80c89c4d777afcaaa705) Merge PicPak Photo mode fix for dotted halos around text (#853)
+[`9e007cf`](https://github.com/dmellok/tesserae/commit/9e007cffcca0496254ce4dce5549cb68566d396d) Merge the Sticky fix for sending photos and dashboards to native control panels
 
 ---
 
