@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.586.0-edge.1798664133, 2026-12-30
+## 0.586.0-edge.1798667115, 2026-12-30
 
-[`9e007cf`](https://github.com/dmellok/tesserae/commit/9e007cffcca0496254ce4dce5549cb68566d396d) Merge the Sticky fix for sending photos and dashboards to native control panels
+[`04f4ca8`](https://github.com/dmellok/tesserae/commit/04f4ca8fc6a38c6f411eff61552ffff797888ee3) Fixed a bug where the maintainer was taking this hobby too seriously.
 
 ---
 
