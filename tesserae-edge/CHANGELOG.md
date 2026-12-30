@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.586.0-edge.1798594965, 2026-12-30
+## 0.586.0-edge.1798597035, 2026-12-30
 
-[`f1f6fca`](https://github.com/dmellok/tesserae/commit/f1f6fca591fabfb3f7599552aa089edcd5033882) Integrate editor and dashboard fixes, native face settings, heartbeat reporting and PRs #850 and #851
+[`60c3448`](https://github.com/dmellok/tesserae/commit/60c34485ba66826b913b80c89c4d777afcaaa705) Merge PicPak Photo mode fix for dotted halos around text (#853)
 
 ---
 
